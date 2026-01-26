@@ -8,5 +8,4 @@ from pymavlink import mavutil
 def tipo_mensaje(drone):
     
     msg = drone.recv_msg()
-
-
+    

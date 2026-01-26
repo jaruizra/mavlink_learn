@@ -1,0 +1,264 @@
+{
+  "main": {
+    "id": "6abaf510d1d59440",
+    "type": "split",
+    "children": [
+      {
+        "id": "7792cb12dd0b9c92",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "14aa7df262549d89",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          },
+          {
+            "id": "91bc7a0acc546176",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Posible arquitectura Manejo Mavlink.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Posible arquitectura Manejo Mavlink"
+            }
+          },
+          {
+            "id": "62207360f4e40a7d",
+            "type": "leaf",
+            "state": {
+              "type": "vscode-editor",
+              "state": {
+                "file": "código/mi_listener.py"
+              },
+              "icon": "lucide-file",
+              "title": "mi_listener"
+            }
+          },
+          {
+            "id": "73615d186a82e2bc",
+            "type": "leaf",
+            "state": {
+              "type": "vscode-editor",
+              "state": {
+                "file": "código/sender.py"
+              },
+              "icon": "lucide-file",
+              "title": "sender"
+            }
+          },
+          {
+            "id": "30570d9b4865399c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Preguntas_Chati.txt.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Preguntas_Chati.txt"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a1b87b2254eb230e",
+    "type": "split",
+    "children": [
+      {
+        "id": "b1682199f8bc795f",
+        "type": "tabs",
+        "dimension": 74.4920993227991,
+        "children": [
+          {
+            "id": "34ce7be45be9c514",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "7f8b73422eea1a98",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "f287455a95f90220",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      },
+      {
+        "id": "42e3b7705b8e975f",
+        "type": "tabs",
+        "dimension": 25.5079006772009,
+        "children": [
+          {
+            "id": "c4a9f9f145511200",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Vista gráfica"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "f9f8ba41542b8ff7",
+    "type": "split",
+    "children": [
+      {
+        "id": "17732a98157fcd50",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4c5452e3e0f5cded",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "a1e007d580c0dd80",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "código/mi_listener.py",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de mi_listener"
+            }
+          },
+          {
+            "id": "6334dea20990a317",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          }
+        ],
+        "currentTab": 1
+      },
+      {
+        "id": "73f6c472c1f23f63",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6fb4bbd45b200146",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 248.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "graph:Abrir vista gráfica": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false,
+      "pexels-banner:🚩 Pixel Banner Menu": false,
+      "vscode-editor:Create Code File": false,
+      "terminal:Open terminal": false
+    }
+  },
+  "active": "62207360f4e40a7d",
+  "lastOpenFiles": [
+    "MAVLINK_FOR_DUMMIESPart1_v.1.1.pdf",
+    "Sin confirmar 727894.crdownload",
+    "Cosas que tiene que hacer la GCSLo primero de todo es mandar hear.md",
+    "README.md",
+    "Sin nombre",
+    "images/mission_planner_hz.png",
+    "código/sender.py",
+    "Preguntas_Chati.txt.md",
+    "código/__pycache__/mi_listener.cpython-312.pyc",
+    "código/__pycache__",
+    "código/mi_listener.py",
+    "Posible arquitectura Manejo Mavlink.md",
+    "código/hilos.py",
+    "notas",
+    "código",
+    "images/simacoda.png",
+    "images",
+    "images/mavlink.png"
+  ]
+}
