@@ -77,7 +77,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -182,13 +182,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "código/mi_listener.py",
+                "file": "código/sender.py",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Esquema de mi_listener"
+              "title": "Esquema de sender"
             }
           },
           {
@@ -240,7 +240,7 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "62207360f4e40a7d",
+  "active": "73615d186a82e2bc",
   "lastOpenFiles": [
     "MAVLINK_FOR_DUMMIESPart1_v.1.1.pdf",
     "Sin confirmar 727894.crdownload",
